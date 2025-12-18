@@ -1,0 +1,5 @@
+# Example with duplicate IDs
+closet width 100 height 100;
+
+box shelf1 at (10, 10) width 30 height 20;
+box shelf1 at (50, 10) width 30 height 20;  # Duplicate ID
